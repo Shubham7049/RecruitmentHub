@@ -22,6 +22,7 @@ import { Badge } from "../../components/common/Badge";
 import { Skeleton } from "../../components/common/Skeleton";
 import { EmptyState } from "../../components/common/EmptyState";
 import { CompanyCard } from "../../components/companies/CompanyCard";
+import { RecruiterJobCard } from "../../components/jobs/RecruiterJobCard";
 import { InterviewCard } from "../../components/interviews/InterviewCard";
 
 export const RecruiterDashboardPage = () => {
